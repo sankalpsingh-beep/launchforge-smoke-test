@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0913" />
+    <meta name="description" content="A tiny static smoke-test application for LaunchForge AI." />
+    <title>Hello from LaunchForge</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar" aria-label="Sample application header">
+        <a class="brand" href="#top" aria-label="LaunchForge smoke test home">
+          <span class="brand-mark" aria-hidden="true">L</span>
+          <span>LAUNCHFORGE<span class="brand-muted"> / SMOKE TEST</span></span>
+        </a>
+        <span class="environment"><span class="environment-dot" aria-hidden="true"></span>STATIC SAMPLE</span>
+      </header>
+
+      <section class="hero" id="top" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>YOUR DEPLOYMENT IS RESPONDING</p>
+          <h1 id="page-title">Hello from<br /><span>LaunchForge</span></h1>
+          <p class="intro">A small, dependency-free app to make sure your deployment is serving real pages. Clean signal, no extra noise.</p>
+          <div class="status-pill" role="status" aria-live="polite">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="status-label">LIVE</span>
+            <span class="status-divider" aria-hidden="true"></span>
+            <span class="status-detail">Static page loaded</span>
+          </div>
+        </div>
+
+        <aside class="signal-card" aria-label="Application health">
+          <div class="signal-topline"><span>CLIENT CHECK</span><span class="signal-index">01 / 01</span></div>
+          <div class="signal-icon" aria-hidden="true"><span>✓</span></div>
+          <p class="signal-title" id="health-title">Checking page…</p>
+          <p class="signal-copy" id="health-copy">Waiting for the sample script to initialize.</p>
+          <div class="signal-rule"><span></span></div>
+          <p class="signal-footnote">Browser-side check only</p>
+        </aside>
+      </section>
+
+      <section class="deployment-panel" aria-labelledby="deployment-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow panel-eyebrow">DEPLOYMENT SNAPSHOT</p>
+            <h2 id="deployment-title">Application details</h2>
+          </div>
+          <span class="panel-state"><span class="panel-state-dot" aria-hidden="true"></span>READY</span>
+        </div>
+        <dl class="details-grid">
+          <div class="detail-item">
+            <dt>Application</dt>
+            <dd>LaunchForge Smoke Test</dd>
+          </div>
+          <div class="detail-item">
+            <dt>Runtime</dt>
+            <dd>Static HTML · CSS · JavaScript</dd>
+          </div>
+          <div class="detail-item">
+            <dt>Served from</dt>
+            <dd id="host-value">Detecting host…</dd>
+          </div>
+          <div class="detail-item">
+            <dt>Server health route</dt>
+            <dd><span class="not-provided">Not provided by this static sample</span></dd>
+          </div>
+        </dl>
+        <div class="panel-footer">
+          <p><span class="footer-mark" aria-hidden="true">✳</span> This page confirms the browser received the sample files.</p>
+          <button class="copy-button" id="copy-url" type="button">Copy page URL <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+      </section>
+
+      <footer class="page-footer">
+        <span>BUILT FOR A QUICK DEPLOYMENT CHECK</span>
+        <span>NO FRAMEWORKS. NO SECRETS. JUST SIGNAL.</span>
+      </footer>
+    </main>
+  </body>
+</html>
