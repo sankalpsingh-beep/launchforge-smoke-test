@@ -1,4 +1,5 @@
-﻿# LaunchForge Smoke Test
+LaunchForge AI deployment verification - December 2026
+ # LaunchForge Smoke Test
 
 A dependency-free static website for testing HTML, CSS, and vanilla JavaScript.
 
